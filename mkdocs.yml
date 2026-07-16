@@ -1,0 +1,107 @@
+site_name: Liquid Green Tech Docs
+site_description: Technical documentation, brand standards, and operations playbooks for Spray Liquid Green and AIG properties.
+site_author: Harvey Barnes (Liquid Green)
+copyright: Copyright &copy; 2026 Spray Liquid Green
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: lime
+      accent: green
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: lime
+      accent: green
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.action.edit
+    - content.tabs.link
+    - content.tooltips
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+extra_css:
+  - assets/extras.css
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Brand & Identity:
+      - brand/index.md
+      - Visual Standards: brand/visual.md
+      - Voice & Tone: brand/voice.md
+      - Logo Usage: brand/logo.md
+  - Operations:
+      - operations/index.md
+      - Job Workflow: operations/job-workflow.md
+      - Quality Checklist: operations/quality.md
+  - Technical:
+      - technical/index.md
+      - Web Stack: technical/web-stack.md
+      - SEO Playbook: technical/seo.md
+      - Deployment: technical/deployment.md
+  - Franchise:
+      - franchise/index.md
+      - Operations Manual: franchise/operations.md
+      - Sales Playbook: franchise/sales.md
+  - Reference:
+      - reference/index.md
+      - Glossary: reference/glossary.md
+      - Contacts: reference/contacts.md
+  - Changelog: changelog.md
+
+repo_url: https://github.com/awright-aig/tech-docs
+repo_name: awright-aig/tech-docs
+edit_uri: edit/main/docs/

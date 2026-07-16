@@ -1,0 +1,43 @@
+/* Custom extras for Liquid Green Tech Docs */
+
+/* Use the brand lime as the primary accent */
+:root {
+  --md-primary-fg-color: #ACD155;
+  --md-primary-fg-color--light: #BADA55;
+  --md-primary-fg-color--dark: #95B945;
+  --md-primary-bg-color: #0a0a0a;
+  --md-primary-bg-color--light: #ffffff;
+  --md-accent-fg-color: #BADA55;
+}
+
+/* Tighten card grid spacing */
+.grid.cards > ul {
+  gap: 16px;
+}
+
+.grid.cards > ul > li {
+  border-radius: 6px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  border-color: var(--md-primary-fg-color);
+  box-shadow: 0 4px 12px rgba(172, 209, 85, 0.15);
+}
+
+/* Brand-mark on hover for the title */
+.md-header__button.md-logo {
+  border-radius: 4px;
+}
+
+/* Make code samples a bit more readable */
+code {
+  font-size: 0.85em;
+}
+
+/* Better table styling */
+table:not([class]) th {
+  background: rgba(172, 209, 85, 0.08);
+}
